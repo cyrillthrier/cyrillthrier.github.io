@@ -1,7 +1,7 @@
-@font-face{font-family:Cormorant;font-weight:500;src:url(fonts/cormorant-500.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Cormorant;font-weight:600;src:url(fonts/cormorant-600.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(fonts/cormorant-500-italic.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Albert;font-weight:100 900;src:url(fonts/albert.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;src:url(cormorant-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(cormorant-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(cormorant-500-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Albert;font-weight:100 900;src:url(albert.woff2) format("woff2");font-display:swap}
 :root{--paper:#F7F2EC;--blush:#F0E7E1;--ink:#2A2522;--soft:#6B625B;--wine:#8B2942;--wine-deep:#6E1F33;--rule:#D3CAC0;--serif:Cormorant,"Times New Roman",serif;--sans:Albert,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
