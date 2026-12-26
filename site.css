@@ -141,6 +141,13 @@ dialog button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px
 @media(max-width:1000px){.hero-seal{display:none}.contact .seal{position:static;transform:none;width:150px;margin-bottom:32px}}
 @media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.figures{grid-template-columns:repeat(2,minmax(0,1fr))}.figures div:nth-child(3){border-left:0}.figures div:nth-child(n+3){border-top:1px solid var(--rule)}}
 @media(max-width:760px){
+.top{position:relative}
+.top.scrolled{background:none;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+header{padding-block:12px 4px;gap:2px}
+.name{font-size:.9rem;letter-spacing:.2em;gap:10px}
+.mono{width:30px;height:30px}
+nav{gap:4px 18px}
+nav a{font-size:.68rem;letter-spacing:.18em}
 .hero .sub,.a-body,.refs,.srcgroup,.funnel li{grid-template-columns:minmax(0,1fr)}
 .funnel li{gap:12px}
 .a-body .graphic{position:static}
